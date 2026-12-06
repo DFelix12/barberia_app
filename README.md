@@ -6,13 +6,13 @@ Prototipo en **Flutter** para explorar la interfaz y los flujos básicos de una 
 
 ## Qué incluye
 
-* **Login y registro:** Acceso con cuentas de prueba y registro de usuario con rol de barbero que entra directo al panel (`login_page.dart`, `auth_provider.dart`).
-* **Panel principal:** Estadísticas y próximas citas de ejemplo, con accesos a **Citas**, **Clientes**, **Servicios** y **Productos** (`dashboard_page.dart`).
-* **Citas:** Lista con cliente, servicio, fecha, precio y estado, más formulario para configurar una cita (`cita_provider.dart`).
-* **Clientes:** Lista de contacto y formularios de alta y edición (`cliente_prodiver.dart`).
-* **Servicios:** Catálogo, precios y métricas ilustrativas como el promedio (`servicio_provider.dart`).
-* **Productos:** Precios, cantidades y alertas visuales de stock bajo o agotado (`producto_provider.dart`).
-* **Notificaciones y perfil:** Avisos de muestra, datos de usuario y cierre de sesión (`notificaciones_page.dart`, `perfil_page.dart`).
+* **Login y registro:** Acceso con cuentas de prueba y registro con rol de barbero hacia el panel (`login_page.dart`, `auth_provider.dart`).
+* **Panel principal:** Resumen visual, próximas citas y accesos a los módulos (`dashboard_page.dart`).
+* **Citas:** Listado con cliente, servicio, fecha, precio y estado, más formulario de cita (`cita_provider.dart`).
+* **Clientes:** Directorio de contacto y formularios para crear o editar (`cliente_prodiver.dart`).
+* **Servicios:** Catálogo con precios y métricas como el promedio (`servicio_provider.dart`).
+* **Productos:** Inventario con precios, cantidades y alertas de stock bajo o agotado (`producto_provider.dart`).
+* **Notificaciones y perfil:** Avisos, datos de cuenta y cierre de sesión (`notificaciones_page.dart`, `perfil_page.dart`).
 
 ---
 
