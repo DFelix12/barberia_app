@@ -60,3 +60,9 @@ Solo necesitas tener **Flutter** instalado y un emulador o teléfono Android con
    ```bash
    git clone <URL_DEL_REPOSITORIO>
    cd barberia_app
+
+2. Descarga dependencias, verifica tu dispositivo y corre la app:
+   ```bash
+   flutter pub get
+   flutter devices
+   flutter run
