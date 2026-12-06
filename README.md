@@ -1,86 +1,62 @@
 # Barbería Pro
 
-> **Prototipo interactivo en Flutter** para la gestión básica de una barbería (citas, clientes, servicios y productos) con datos de ejemplo en memoria y enfoque en flujo de interfaz y experiencia de usuario.
+Prototipo en **Flutter** para explorar la interfaz y los flujos básicos de una barbería (**citas, clientes, servicios y productos**). Funciona como demostración visual con datos de ejemplo en memoria, sin servidor ni base de datos conectada.
 
 ---
 
-## Resumen del proyecto
+## Qué incluye
 
-**Barbería Pro** es una aplicación móvil construida con **Flutter** que presenta el flujo visual y la estructura de módulos de una barbería. Actualmente opera como **demostración frontend** con información simulada en memoria y formularios orientados a validar interfaz y flujo, sin conexión a un servidor remoto ni persistencia en base de datos.
-
----
-
-## Módulos y funcionalidades
-
-* **Inicio de sesión y registro:** Pantalla inicial de acceso con cuentas de demostración y formulario de registro que crea un perfil con rol de barbero e ingresa directamente al panel (`login_page.dart`, `auth_provider.dart`).
-* **Panel principal (Dashboard):** Resumen visual con estadísticas ilustrativas, próximas citas y accesos rápidos a **Citas**, **Clientes**, **Servicios** y **Productos** (`dashboard_page.dart`).
-* **Gestión de Citas:** Listado con cliente, servicio, fecha, precio y estado, junto con formulario para seleccionar cliente, servicio, fecha, hora y estado (`cita_provider.dart`).
-* **Gestión de Clientes:** Directorio de contacto con vistas y formularios para alta y edición (`cliente_prodiver.dart`).
-* **Gestión de Servicios:** Catálogo de servicios, precios y métricas ilustrativas como el precio promedio (`servicio_provider.dart`).
-* **Gestión de Productos:** Inventario visual con precios, cantidades y alertas de stock bajo o agotado (`producto_provider.dart`).
-* **Notificaciones y perfil:** Bandeja de avisos de ejemplo y pantalla de perfil con opciones de cuenta y cierre de sesión (`notificaciones_page.dart`, `perfil_page.dart`).
+* **Login y registro:** Acceso con cuentas de prueba y registro de usuario con rol de barbero que entra directo al panel (`login_page.dart`, `auth_provider.dart`).
+* **Panel principal:** Estadísticas y próximas citas de ejemplo, con accesos a **Citas**, **Clientes**, **Servicios** y **Productos** (`dashboard_page.dart`).
+* **Citas:** Lista con cliente, servicio, fecha, precio y estado, más formulario para configurar una cita (`cita_provider.dart`).
+* **Clientes:** Lista de contacto y formularios de alta y edición (`cliente_prodiver.dart`).
+* **Servicios:** Catálogo, precios y métricas ilustrativas como el promedio (`servicio_provider.dart`).
+* **Productos:** Precios, cantidades y alertas visuales de stock bajo o agotado (`producto_provider.dart`).
+* **Notificaciones y perfil:** Avisos de muestra, datos de usuario y cierre de sesión (`notificaciones_page.dart`, `perfil_page.dart`).
 
 ---
 
-## Demostración visual
+## Vista previa (GIFs)
 
-### Acceso y panel principal
-
-| Inicio de sesión y registro | Panel principal |
+### Acceso y panel
+| Login y registro | Panel principal |
 | :---: | :---: |
-| ![Inicio de sesión y registro](assets/gifs/login_registro.gif) | ![Panel principal](assets/gifs/panel_principal.gif) |
+| ![Login y registro](assets/gifs/login_registro.gif) | ![Panel principal](assets/gifs/panel_principal.gif) |
 
-### Módulos de gestión
-
-#### Citas
-| Listado y flujo general | Crear cita | Editar cita |
+### Citas
+| Listado | Crear | Editar |
 | :---: | :---: | :---: |
 | ![Citas listado](assets/gifs/citas_lista.gif) | ![Crear cita](assets/gifs/citas_crear.gif) | ![Editar cita](assets/gifs/citas_editar.gif) |
 
-#### Clientes
-| Listado y flujo general | Crear cliente | Editar cliente |
+### Clientes
+| Listado | Crear | Editar |
 | :---: | :---: | :---: |
 | ![Clientes listado](assets/gifs/clientes_lista.gif) | ![Crear cliente](assets/gifs/clientes_crear.gif) | ![Editar cliente](assets/gifs/clientes_editar.gif) |
 
-#### Servicios
-| Listado y flujo general | Crear servicio | Editar servicio |
+### Servicios
+| Listado | Crear | Editar |
 | :---: | :---: | :---: |
 | ![Servicios listado](assets/gifs/servicios_lista.gif) | ![Crear servicio](assets/gifs/servicios_crear.gif) | ![Editar servicio](assets/gifs/servicios_editar.gif) |
 
-#### Productos
-| Listado y flujo general | Crear producto | Editar producto |
+### Productos
+| Listado | Crear | Editar |
 | :---: | :---: | :---: |
 | ![Productos listado](assets/gifs/productos_lista.gif) | ![Crear producto](assets/gifs/productos_crear.gif) | ![Editar producto](assets/gifs/productos_editar.gif) |
 
 ---
 
-## Alcance actual y notas técnicas
+## Alcance actual
 
-Para mantener claridad sobre el estado real del código en su etapa actual:
-
-* **Autenticación en memoria:** Las cuentas de prueba y el registro funcionan localmente sin validación contra un backend.
-* **Datos mock / precargados:** Las métricas del panel y las listas iniciales de cada módulo usan datos de ejemplo.
-* **Estado de formularios y acciones:** Las vistas de crear, editar y eliminar están construidas en gran medida a nivel de interfaz:
-  * Los formularios de **Clientes**, **Servicios** y **Productos** validan entradas y muestran retroalimentación visual sin mutar aún las listas principales.
-  * El formulario de **Citas** prepara los datos de la cita, pero la pantalla de listado aún no integra ese resultado.
-  * Acciones como editar perfil o marcar notificaciones como leídas muestran avisos sin persistir cambios.
-* **Próximos pasos naturales:** Conectar los *providers* a una API REST o base de datos persistente, completar la sincronización de altas/ediciones/bajas en las listas y calcular las métricas del panel de forma dinámica.
+* **Datos en memoria:** El inicio de sesión, el panel y las listas iniciales usan información de ejemplo.
+* **Formularios en etapa visual:** Las vistas de crear, editar y eliminar están mayormente armadas; los formularios de **Clientes**, **Servicios** y **Productos** validan y muestran aviso sin modificar aún las listas, y el de **Citas** prepara la cita sin integrarla todavía al listado. Opciones como editar perfil o marcar notificaciones como leídas solo muestran mensaje.
 
 ---
 
-## Estructura del proyecto
+## Cómo correrlo en local
 
-```text
-lib/
-├── main.dart
-├── providers/
-│   ├── auth_provider.dart
-│   ├── cita_provider.dart
-│   ├── cliente_prodiver.dart
-│   ├── servicio_provider.dart
-│   └── producto_provider.dart
-└── pages/
-    ├── login_page.dart
-    ├── dashboard_page.dart
-    ├── notificaciones_page.dart
-    └── perfil_page.dart
+Solo necesitas tener **Flutter** instalado y un emulador o teléfono Android conectado (con **Depuración USB** activada si usas teléfono físico).
+
+1. Clona el repositorio y entra a la carpeta:
+   ```bash
+   git clone <URL_DEL_REPOSITORIO>
+   cd barberia_app
