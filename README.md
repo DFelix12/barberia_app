@@ -1,6 +1,6 @@
 # Barbería Pro
 
-Prototipo en **Flutter** para explorar la interfaz y los flujos básicos de una barbería (**citas, clientes, servicios y productos**). Funciona como demostración visual con datos de ejemplo en memoria, sin servidor ni base de datos conectada.
+> Prototipo en **Flutter** para explorar la interfaz y los flujos básicos de una barbería (**citas, clientes, servicios y productos**). Funciona como demostración visual con datos de ejemplo en memoria, sin servidor ni base de datos conectada.
 
 ---
 
